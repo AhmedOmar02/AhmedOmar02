@@ -1,85 +1,64 @@
-# 👋 Hi, I'm Ahmed Alimrani
-🎓 **Computer Engineer** | **Recently Graduated**
-💻 Focused on **Back-End Engineering**, with a growing interest in **Deep Learning** and **Machine Learning**
-📍 Gaza, Palestine
+# Ahmed Alimrani
 
----
+**Backend Software Engineer** · Python · TypeScript · FastAPI · Node.js · PostgreSQL<br>
+Gaza, Palestine · Open to remote roles
 
-## 💼 Featured Project: Mentorship Platform (Back-End System)
-A full backend for a web platform connecting mentees with expert mentors, built with a focus on clean API design and real-world business logic.
+I build and test REST APIs, with a focus on API security and access control: making sure every user can reach only the data they're allowed to. I'm a Computer Engineering graduate of the Islamic University of Gaza and a graduate of the Gaza Sky Geeks Market Ready backend program. I also build with LLMs and deep learning.
 
-**What I built:**
-- 🔐 JWT-based authentication and role-based access control (RBAC) for mentors, mentees, and admins
-- 📅 Scheduling and booking system with conflict detection, integrated with the Google Calendar API
-- 🧩 RESTful CRUD APIs for user profiles, mentor-mentee data, and session management
-- 🛡️ Admin-only endpoints for platform moderation and user management
-- 🤝 Built as part of a 2-person backend team, with shared ownership across auth, scheduling, and admin modules
+Currently open to remote backend roles and paid internships.
 
-🛠 **Tech Stack:** Node.js, Express.js, TypeScript, Prisma ORM, MySQL
+## Featured work
 
-🔗 **Repository:** https://github.com/AhmadAlBarasy/mentorship-platform-api/
+### CVerge — Recruitment API (Gaza Sky Geeks × Simera)
+A FastAPI and PostgreSQL REST API that merges uploaded CVs and LinkedIn exports into one structured candidate profile, using LLM extraction with human review. Built by a 5-developer team.
 
-🔗 **Live:** https://growthly.netlify.app/
+- Designed role-based and object-level authorization through a central permission matrix for candidates, reviewers and admins, blocking cross-candidate data access; covered by 44 pytest tests
+- Served as the team's integrator, merging 9 pull requests into `dev` and `main`
+- Fixed a regression that rejected every stored profile, and added regression tests
 
----
+**Stack:** Python, FastAPI, PostgreSQL, Alembic, RabbitMQ, Docker Compose, JWT, pytest<br>
+**Repo:** [Simera-Team/GSG-Project](https://github.com/Simera-Team/GSG-Project)
 
-## 🤖 Other Project: BetweenTheLines.AI (AI-Powered Full-Stack App)
-A full-stack web application that analyzes a sentence and generates multiple possible interpretations, helping users avoid miscommunication before they respond.
+### Growthly — Mentorship Platform API
+Backend for a live platform connecting mentors and mentees through communities and bookable sessions. Graduation project, built by a 4-developer team.
 
-**What I built:**
-- 🧠 AI integration with DeepSeek via the OpenAI-compatible SDK to generate 2–4 distinct interpretations per sentence
-- 🎭 Tone detection per interpretation (neutral, frustrated, sarcastic, anxious, affectionate, etc.) and a dominant tone summary
-- 📝 Optional context fields (relationship type, channel, background) to ground interpretations in the user's situation
-- ⚡ Stateless REST API with clean separation: AI logic isolated in a dedicated service layer, keeping the provider swappable
-- 🖥️ React frontend for submitting sentences and displaying interpretations with their explanations and tones
+- Co-developed a REST API with 67 endpoints and 14 data models; built 18 of the endpoints, covering community access, user reporting, two-factor authentication settings and the mentee dashboard
+- Built community-level access-control middleware and verified it across admin, manager, mentor, mentee and non-member scenarios
+- Integrated the Google Calendar API for session scheduling, with booking-conflict detection
+- Documented the API with OpenAPI/Swagger
 
-🛠 **Tech Stack:** Node.js, Express.js, React, DeepSeek API
+**Stack:** TypeScript, Node.js, Express.js, Prisma, MySQL<br>
+**Repo:** [mentorship-platform-api](https://github.com/AhmadAlBarasy/mentorship-platform-api) · **Live:** [growthly.netlify.app](https://growthly.netlify.app/)
 
-🔗 **Backend Repository:** https://github.com/AhmedOmar02/between-the-lines-ai
+### BetweenTheLines.AI — LLM-Powered Message Interpreter
+A full-stack app that reads a message and suggests 2–4 possible interpretations, with the tone behind each, so users can reply without misunderstanding.
 
-🔗 **Front-end Repository:** [https://github.com/AhmedOmar02/between-the-lines-ai](https://github.com/AhmedOmar02/between-the-lines-ai-frontend.git)
+- Integrated DeepSeek through the OpenAI-compatible SDK, with optional context (relationship, channel, background) to ground the results
+- Kept the AI logic in its own service layer, so the model provider can be swapped without touching the API
+- Stateless REST API with a React frontend
 
-🔗 **Live:** https://between-the-lines-ai-frontend.vercel.app/
+**Stack:** Node.js, Express.js, React, DeepSeek API<br>
+**Repos:** [backend](https://github.com/AhmedOmar02/between-the-lines-ai) · [frontend](https://github.com/AhmedOmar02/between-the-lines-ai-frontend) · **Live:** [between-the-lines-ai-frontend.vercel.app](https://between-the-lines-ai-frontend.vercel.app/)
 
+### Damage Vision — Building Damage Detection
+A deep learning project, inspired by reconstruction needs in Gaza, that classifies building photos as destroyed or not destroyed.
 
+- Trained a binary image-classification model with TensorFlow/Keras
+- Served the model through a Django REST Framework backend with a React demo frontend
+- Next step: multi-level damage scoring
 
----
+**Stack:** Python, TensorFlow/Keras, Django REST Framework, React<br>
+**Repos:** [model](https://github.com/AhmedOmar02/Damage_Vision_project) · [backend](https://github.com/AhmedOmar02/Damage-Vision-backend)
 
-## 🧠 Other Project: Damage_Vision (Machine Learning & Deep Learning)
-A learning-driven project applying deep learning to detect and assess **building damage from images**, inspired by post-war reconstruction needs in Gaza.
+## Tech stack
 
-- Built a binary image classification model (destroyed vs. not destroyed), with plans to extend toward multi-level damage scoring
-- Applied core concepts from the *Deep Learning Specialization (deeplearning.ai)*
-- Built a full-stack demo with a React frontend and a Django REST backend serving the trained model
+- **Languages:** Python, TypeScript, JavaScript, Java, SQL
+- **Backend:** FastAPI, Django REST Framework, Node.js, Express.js, Prisma, REST API design, JWT, RBAC
+- **Databases:** PostgreSQL, MySQL
+- **AI/ML:** LLM integration (OpenAI-compatible APIs), TensorFlow/Keras
+- **Testing & DevOps:** pytest, Postman, Docker, Docker Compose, RabbitMQ, GitHub Actions, Git, Linux
 
-🔗 **Repository:** https://github.com/AhmedOmar02/Damage_Vision_project
+## Contact
 
----
-
-## 🛠 Tech Stack
-
-### Back-End Development
-- Node.js, Express.js
-- Prisma ORM
-- MySQL · DBeaver
-- REST API design, JWT auth, RBAC
-
-### Programming Languages
-- JavaScript, TypeScript
-- Python
-- Java
-
-### DevOps & Tools
-- Git & GitHub Actions
-- Docker
-- Linux
-
-### Machine Learning / Deep Learning (in progress)
-- Python, TensorFlow/Keras
-- Deep Learning Specialization (deeplearning.ai)
-
----
-
-## 📫 Contact
-- GitHub: **@AhmedOmar02**
-- Email: **ahmedalimrany@gmail.com**
+- Email: ahmedalimrany@gmail.com
+- LinkedIn: [linkedin.com/in/ahmed-alimrany](https://linkedin.com/in/ahmed-alimrany)
